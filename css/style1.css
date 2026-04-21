@@ -1,0 +1,182 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: black;
+    margin: 0px;
+    text-align: center;
+}
+
+.page-shell {
+    width: 100%;
+}
+
+.content-shell {
+    margin: 20px;
+}
+
+.footer-shell {
+    margin: 20px;
+}
+
+.contact-shell {
+    margin: 20px;
+}
+
+.hero {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 30px;
+}
+
+.content-area {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 30px;
+}
+
+.site-footer {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 30px;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 30px;
+}
+
+.brand {
+    color: navy;
+    font-family: Arial, sans-serif;
+    font-size: 34px;
+    margin: 0px 0px 20px 0px;
+}
+
+.site-nav {
+    margin: 0px 0px 20px 0px;
+}
+
+.nav-link {
+    background-color: beige;
+    color: brown;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    padding: 5px;
+    margin: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 300px;
+    margin: 0px 0px 20px 0px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.hero-title {
+    color: darkgreen;
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    margin: 0px 0px 10px 0px;
+}
+
+.hero-text {
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0px 0px 10px 0px;
+}
+
+.hero-quote {
+    color: purple;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    margin: 10px 0px 0px 0px;
+}
+
+.section-title {
+    color: navy;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    margin: 0px 0px 20px 0px;
+}
+
+.meme-image {
+    width: 100%;
+    height: 300px;
+    margin: 20px 0px 10px 0px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.meme-title {
+    color: brown;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    margin: 0px 0px 10px 0px;
+}
+
+.meme-text {
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0px 0px 20px 0px;
+}
+
+.footer-text {
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 5px 0px 5px 0px;
+}
+
+.contact-title {
+    color: navy;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    margin: 0px 0px 15px 0px;
+}
+
+.contact-label {
+    color: darkgreen;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    margin: 20px 0px 10px 0px;
+}
+
+.contact-text {
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0px 0px 10px 0px;
+}
+
+.contact-link {
+    background-color: beige;
+    color: brown;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    padding: 8px;
+    margin: 0px 0px 10px 0px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
